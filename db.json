@@ -9,7 +9,10 @@
       "likes": 26,
       "comentarios": 5,
       "anexo": 0,
-      "urlImagem": null
+      "urlImagem": null,
+      "local": "São Sebastião/AL",
+      "latitude":-9.929305395413166,
+      "longitude":-36.555304751469784
     },
     {
       "id": 2,
@@ -20,7 +23,10 @@
       "likes": 504,
       "comentarios": 230,
       "anexo": 0,
-      "urlImagem": "https://www.daninoce.com.br/wp-content/uploads/2017/07/9-vistas-incriveis-no-rio-de-janeiro-danielle-noce-imagem-destaque.jpg"
+      "urlImagem": "https://www.daninoce.com.br/wp-content/uploads/2017/07/9-vistas-incriveis-no-rio-de-janeiro-danielle-noce-imagem-destaque.jpg",
+      "local": "Rio de Janeiro/RJ",
+      "latitude":-22.903807039491465,
+      "longitude":-43.181031192998496
     },
     {
       "id": 3,
@@ -31,7 +37,10 @@
       "likes": 60,
       "comentarios": 3,
       "anexo": 1,
-      "urlImagem": null
+      "urlImagem": null,
+      "local": "Pov. Cangandu - Arapiraca/AL",
+      "latitude":-9.79374191325242,
+      "longitude":-36.58231395079474
     },
     {
       "id": 4,
@@ -42,7 +51,10 @@
       "likes": 0,
       "comentarios": 0,
       "anexo": 0,
-      "urlImagem": null
+      "urlImagem": null,
+      "local": "Dist. Cana Brava - São Sebastião/AL",
+      "latitude":-9.987784531653906,
+      "longitude":-36.560167185179424
     }
   ],
   "user": [
